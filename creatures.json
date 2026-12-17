@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "creatures": [
+    {
+      "id": "sewer-scuttler",
+      "name": "Канализационный шмыгун",
+      "level": -1,
+      "maxHp": 8,
+      "ac": 14,
+      "speed": "25 футов, лазание 15 футов",
+      "perception": 4,
+      "saves": {
+        "fortitude": 2,
+        "reflex": 7,
+        "will": 3
+      },
+      "attacks": [
+        {
+          "name": "Укус",
+          "attackBonus": 6,
+          "damage": "1d4+1 колющего",
+          "range": "Ближняя, 5 футов"
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "watch-deserter",
+      "name": "Беглый стражник",
+      "level": 0,
+      "maxHp": 16,
+      "ac": 15,
+      "speed": "25 футов",
+      "perception": 5,
+      "saves": {
+        "fortitude": 6,
+        "reflex": 4,
+        "will": 3
+      },
+      "attacks": [
+        {
+          "name": "Дубинка",
+          "attackBonus": 7,
+          "damage": "1d6+2 дробящего",
+          "range": "Ближняя, 5 футов"
+        },
+        {
+          "name": "Арбалет",
+          "attackBonus": 5,
+          "damage": "1d8 колющего",
+          "range": "Дальняя, шаг дистанции 60 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Отступление",
+          "description": "Один раз за раунд после промаха стражник может сделать Шаг."
+        }
+      ]
+    },
+    {
+      "id": "thorn-bandit",
+      "name": "Бандит Терновника",
+      "level": 1,
+      "maxHp": 22,
+      "ac": 17,
+      "speed": "25 футов",
+      "perception": 6,
+      "saves": {
+        "fortitude": 7,
+        "reflex": 8,
+        "will": 4
+      },
+      "attacks": [
+        {
+          "name": "Короткий меч",
+          "attackBonus": 9,
+          "damage": "1d6+3 колющего",
+          "range": "Ближняя, 5 футов"
+        },
+        {
+          "name": "Метательный нож",
+          "attackBonus": 7,
+          "damage": "1d4+3 колющего",
+          "range": "Дальняя, шаг дистанции 10 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Засада",
+          "description": "Первый успешный Удар по застигнутой врасплох цели наносит 1d4 дополнительного урона."
+        }
+      ]
+    },
+    {
+      "id": "marsh-hound",
+      "name": "Болотная гончая",
+      "level": 1,
+      "maxHp": 24,
+      "ac": 16,
+      "speed": "35 футов, плавание 20 футов",
+      "perception": 8,
+      "saves": {
+        "fortitude": 7,
+        "reflex": 8,
+        "will": 4
+      },
+      "attacks": [
+        {
+          "name": "Челюсти",
+          "attackBonus": 9,
+          "damage": "1d8+2 колющего",
+          "range": "Ближняя, 5 футов"
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "ash-moth",
+      "name": "Пепельный мотылёк",
+      "level": 2,
+      "maxHp": 30,
+      "ac": 18,
+      "speed": "10 футов, полёт 40 футов",
+      "perception": 8,
+      "saves": {
+        "fortitude": 5,
+        "reflex": 10,
+        "will": 8
+      },
+      "attacks": [
+        {
+          "name": "Крыло",
+          "attackBonus": 10,
+          "damage": "1d6+4 дробящего",
+          "range": "Ближняя, 5 футов"
+        },
+        {
+          "name": "Пепельная струя",
+          "attackBonus": 10,
+          "damage": "1d8+3 огнём",
+          "range": "Дальняя, шаг дистанции 30 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Облако пепла",
+          "description": "Раз за бой создаёт облако радиусом 10 футов, которое до начала следующего хода делает находящихся в нём существ скрытыми."
+        }
+      ]
+    },
+    {
+      "id": "quarry-warden",
+      "name": "Каменоломный надзиратель",
+      "level": 3,
+      "maxHp": 48,
+      "ac": 20,
+      "speed": "25 футов",
+      "perception": 10,
+      "saves": {
+        "fortitude": 12,
+        "reflex": 7,
+        "will": 9
+      },
+      "attacks": [
+        {
+          "name": "Длинный молот",
+          "attackBonus": 12,
+          "damage": "1d10+6 дробящего",
+          "range": "Ближняя, 10 футов"
+        },
+        {
+          "name": "Брошенный камень",
+          "attackBonus": 10,
+          "damage": "1d8+4 дробящего",
+          "range": "Дальняя, шаг дистанции 20 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Неподвижная стойка",
+          "description": "Получает бонус обстоятельства +2 к КС против попыток Толкнуть или Опрокинуть его."
+        }
+      ]
+    },
+    {
+      "id": "frost-sentinel",
+      "name": "Страж инея",
+      "level": 4,
+      "maxHp": 65,
+      "ac": 21,
+      "speed": "20 футов",
+      "perception": 11,
+      "saves": {
+        "fortitude": 13,
+        "reflex": 9,
+        "will": 11
+      },
+      "attacks": [
+        {
+          "name": "Ледяное копьё",
+          "attackBonus": 14,
+          "damage": "2d6+5 колющего + 1d4 холодом",
+          "range": "Ближняя, 10 футов"
+        },
+        {
+          "name": "Осколок льда",
+          "attackBonus": 12,
+          "damage": "2d6 холодом",
+          "range": "Дальняя, шаг дистанции 40 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Иней под ногами",
+          "description": "Клетки в пределах 5 футов от стража считаются труднопроходимой местностью для его врагов."
+        }
+      ]
+    },
+    {
+      "id": "echo-of-ruins",
+      "name": "Эхо руин",
+      "level": 3,
+      "maxHp": 42,
+      "ac": 19,
+      "speed": null,
+      "perception": 10,
+      "saves": {
+        "fortitude": 7,
+        "reflex": 12,
+        "will": 11
+      },
+      "attacks": [
+        {
+          "name": "Теневое касание",
+          "attackBonus": 12,
+          "damage": "1d8+5 пустотой",
+          "range": "Ближняя, 5 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Ускользающая форма",
+          "description": "Раз за раунд после получения урона может переместиться на 5 футов без провокации реакций."
+        }
+      ]
+    },
+    {
+      "id": "rune-guardian",
+      "name": "Рунный хранитель",
+      "level": 5,
+      "maxHp": 83,
+      "ac": 23,
+      "speed": "25 футов",
+      "perception": 13,
+      "saves": {
+        "fortitude": 15,
+        "reflex": 11,
+        "will": 13
+      },
+      "attacks": [
+        {
+          "name": "Каменный кулак",
+          "attackBonus": 15,
+          "damage": "2d8+5 дробящего",
+          "range": "Ближняя, 10 футов"
+        },
+        {
+          "name": "Рунный импульс",
+          "attackBonus": 14,
+          "damage": "2d6+5 силового",
+          "range": "Дальняя, шаг дистанции 60 футов"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Запас энергии",
+          "description": "Один раз за бой восстанавливает 15 HP в начале своего хода."
+        },
+        {
+          "name": "Разряд",
+          "description": "При критическом попадании импульсом цель дополнительно получает 1d6 силового урона."
+        }
+      ]
+    },
+    {
+      "id": "crystal-swarm",
+      "name": "Кристаллический рой",
+      "level": 0,
+      "maxHp": 12,
+      "ac": 14,
+      "speed": "20 футов",
+      "saves": null,
+      "attacks": [],
+      "abilities": [
+        {
+          "name": "Рой",
+          "description": "Противники, начинающие ход в пространстве роя, получают 1d4 режущего урона."
+        }
+      ]
+    }
+  ]
+}
